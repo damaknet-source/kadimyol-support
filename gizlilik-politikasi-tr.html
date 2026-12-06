@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kadim Yol – Gizlilik Politikası</title>
+<style>
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;max-width:820px;margin:0 auto;padding:24px 18px 60px;line-height:1.6;color:#1f2937;background:#fff}
+h1{font-size:26px;margin-bottom:4px}h2{font-size:19px;margin-top:30px;border-bottom:1px solid #e5e7eb;padding-bottom:4px}h3{font-size:16px;margin-top:18px}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{border:1px solid #d1d5db;padding:6px 8px;text-align:left;vertical-align:top}th{background:#f3f4f6}
+.note{background:#fff7ed;border:1px solid #fdba74;padding:10px 12px;border-radius:6px}.muted{color:#6b7280;font-size:14px}
+</style>
+</head>
+<body>
+<h1>Kadim Yol – Gizlilik Politikası</h1>
+<p class="muted">Yürürlük tarihi: [YAYIN TARİHİ] · Son güncelleme: [TARİH]<br>
+Uygulama: Kadim Yol (İngilizce adı: The Ancient Road) · Android paket adı: com.bycaretta.kadimyol · Geliştirici: AOM Games</p>
+
+<p>Bu politika, Kadim Yol mobil oyununu ("Oyun") kullandığınızda hangi bilgilerin toplandığını, nasıl kullanıldığını, nerede saklandığını ve haklarınızı açıklar. Oyunu kullanarak bu politikayı kabul etmiş olursunuz.</p>
+
+<h2>1. Özet</h2>
+<ul>
+<li>Oyuna Google hesabınızla giriş yaparsınız; giriş Google'ın Firebase Authentication hizmetiyle yapılır.</li>
+<li>Oyun ilerlemeniz, oyuncu adınız, sıralama ve birlik bilgileriniz Google Cloud Firestore veritabanında saklanır; oyun kuralları Google Cloud Functions sunucu işlevleriyle uygulanır.</li>
+<li>Oyunda <strong>reklam yoktur</strong>, <strong>gerçek parayla satın alma yoktur</strong> ve <strong>sohbet şu anda kapalıdır</strong>.</li>
+<li>Oyun konum, kişiler, kamera, mikrofon, fotoğraf veya dosyalarınıza erişmez. Uygulamanın istediği tek izin internet erişimidir.</li>
+<li>Verilerinizi satmayız ve reklam amacıyla üçüncü taraflarla paylaşmayız.</li>
+</ul>
+
+<h2>2. Toplanan bilgiler</h2>
+<h3>2.1 Google ile giriş (Firebase Authentication)</h3>
+<p>Google ile giriş yaptığınızda Firebase Authentication, Google hesabınıza ait şu bilgileri işler ve saklar: benzersiz kullanıcı kimliği (UID), e-posta adresi, Google hesabındaki görünen ad ve profil fotoğrafı bağlantısı (Google'ın sağladığı ölçüde). E-posta adresiniz yalnızca oyundaki hesap kutusunda size gösterilir; oyunun veritabanındaki oyuncu kayıtlarına veya diğer oyunculara açık alanlara yazılmaz. Google hesap şifreniz oyuna hiçbir zaman iletilmez.</p>
+
+<h3>2.2 Oyuncu kayıtları (Cloud Firestore)</h3>
+<table>
+<tr><th>Bilgi</th><th>Örnek / içerik</th><th>Kimler görebilir</th></tr>
+<tr><td>Oyun ilerlemesi (bulut kaydı)</td><td>Seviyeler, altın, elmas, zarlar, ekipman, dost/destek, macera ve görev ilerlemesi, ayarlar</td><td>Yalnızca siz (ve sunucu)</td></tr>
+<tr><td>Kayıt eşleştirme bilgisi</td><td>Uygulamanın kendisinin ürettiği rastgele cihaz kimliği ve kayıt sıra numarası (cihazın donanım kimliği, reklam kimliği veya IMEI DEĞİLDİR)</td><td>Yalnızca siz (ve sunucu)</td></tr>
+<tr><td>Oyuncu adı (takma ad)</td><td>Oyunda seçtiğiniz veya oyunun önerdiği benzersiz ad</td><td>Diğer oyuncular (sıralama, birlik)</td></tr>
+<tr><td>Sıralama bilgisi</td><td>Oyuncu adı, güç puanı, macera / dünya / aşama ilerlemesi</td><td>Diğer oyuncular</td></tr>
+<tr><td>Birlik bilgisi</td><td>Birlik adı, açıklaması, amblemi, üyelik, rol, güç, bağışlar, başvurular, haftalık görev ilerlemesi</td><td>Aynı birliğin üyeleri; birlik adı/sıralaması tüm oyuncular</td></tr>
+<tr><td>Sunucu ekonomi kayıtları</td><td>Savaş/ödül/harcama işlemlerinin sunucudaki doğrulama ve işlem kayıtları, hile/karantina incelemesi için gerekli kayıtlar</td><td>Yalnızca sunucu ve geliştirici</td></tr>
+</table>
+
+<h3>2.3 Cihazınızda tutulan bilgiler</h3>
+<p>Oyun, ilerlemenizi ve ayarlarınızı (dil, ses vb.) cihazınızın uygulama depolamasında da saklar. Bu veriler uygulamayı kaldırdığınızda veya uygulama verilerini temizlediğinizde silinir.</p>
+
+<h3>2.4 Teknik kayıtlar</h3>
+<p>Google Firebase / Google Cloud hizmetleri, hizmeti sunmak ve güvenliği sağlamak için kendi altyapılarında teknik kayıtlar (ör. istek zamanı, IP adresi, hata kayıtları) tutabilir. Oyunun kendisi analitik, reklam veya çökme raporlama aracı içermez.</p>
+
+<h2>3. Bilgilerin kullanım amaçları</h2>
+<ul>
+<li>Hesabınızı oluşturmak, oturumunuzu açmak ve ilerlemenizi cihazlar arasında korumak.</li>
+<li>Oyun ödüllerini, harcamalarını ve savaş sonuçlarını sunucuda doğrulamak; hile ve kötüye kullanımı önlemek.</li>
+<li>Sıralama, birlik ve benzersiz oyuncu adı özelliklerini çalıştırmak.</li>
+<li>Uygunsuz oyuncu/birlik adlarını engellemek (kelime filtresi) ve oyun güvenliğini sağlamak.</li>
+<li>Zorunlu güncelleme gibi teknik işlevleri yürütmek; destek taleplerinizi yanıtlamak.</li>
+</ul>
+<p>Bilgileriniz reklam, profil oluşturma veya pazarlama amacıyla kullanılmaz ve satılmaz.</p>
+
+<h2>4. Üçüncü taraf hizmetler</h2>
+<p>Oyun, hizmet sağlayıcı olarak yalnızca Google hizmetlerini kullanır:</p>
+<ul>
+<li><strong>Google Sign-In / Firebase Authentication</strong> – giriş</li>
+<li><strong>Cloud Firestore</strong> – oyuncu kayıtları</li>
+<li><strong>Cloud Functions for Firebase</strong> (europe-west1 bölgesi) – sunucu oyun kuralları</li>
+<li><strong>Google Play</strong> – uygulamanın dağıtımı ve güncellenmesi</li>
+</ul>
+<p>Bu hizmetler verileri bizim adımıza ve Google'ın kendi gizlilik koşullarına göre işler: <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a>, <a href="https://firebase.google.com/support/privacy">Firebase gizlilik ve güvenlik</a>. Verileriniz Google'ın dünya genelindeki veri merkezlerinde işlenebilir.</p>
+
+<h2>5. Reklamlar ve satın almalar</h2>
+<p><strong>Reklamlar:</strong> Oyunun bu sürümünde reklam yoktur ve reklam SDK'sı bulunmaz. <strong>Satın almalar:</strong> Gerçek parayla satın alma şu anda kapalıdır; oyundaki mağaza bölümü kilitlidir ve ödeme bilgisi toplanmaz. Reklamlar veya uygulama içi satın almalar ileride eklenirse bu politika, oyun içinde ve Google Play'de güncellenecek; satın alma ödemeleri yalnızca Google Play faturalandırma sistemi üzerinden işlenecek ve kart bilgileriniz bize iletilmeyecektir.</p>
+
+<h2>6. Sohbet ve moderasyon</h2>
+<p><strong>Şu anki durum:</strong> Global ve birlik sohbeti oyunda "Çok yakında" olarak görünür ve kapalıdır; sohbet mesajı toplanmaz.</p>
+<p><strong>Sohbet ileride açılırsa:</strong> yalnızca Google hesabıyla giriş yapmış oyuncular mesaj gönderebilecek; mesajlar oyuncu adıyla birlikte ilgili odadaki oyunculara görünecek; uygunsuz içerik kelime filtresi ve gönderim sınırlarıyla engellenecek; oyuncular mesajları şikâyet edebilecek ve oyuncu engelleyebilecek; şikâyet edilen mesajlar inceleme ve kötüye kullanımı önleme amacıyla en fazla 30 gün saklanacak. Şikâyet eden oyuncunun kimliği şikâyet edilen oyuncuya gösterilmez. Sohbet açılmadan önce bu bölüm güncellenecektir.</p>
+<p><strong>Oyuncu ve birlik adları:</strong> Diğer oyunculara görünen adlar ve birlik açıklamaları uygunsuz kelime filtresinden geçer. Uygunsuz ad kullanan oyunculardan ad değiştirmeleri istenebilir.</p>
+
+<h2>7. Saklama süresi ve güvenlik</h2>
+<ul>
+<li>Hesap ve oyun verileriniz, hesabınız etkin olduğu sürece saklanır. Silme talebinizden sonra en geç [30] gün içinde silinir; yasal yükümlülük veya kötüye kullanım incelemesi gerektiren kayıtlar yalnızca gerekli süre kadar tutulabilir.</li>
+<li>Uygulama ile sunucular arasındaki tüm iletişim şifreli (HTTPS/TLS) bağlantılarla yapılır.</li>
+<li>Veritabanı erişimi güvenlik kurallarıyla sınırlandırılmıştır: her oyuncu yalnızca kendi kaydını okuyabilir; ekonomi ve ödül işlemleri yalnızca sunucuda doğrulanır.</li>
+<li>Hiçbir sistem %100 güvenli değildir; ancak verilerinizi korumak için makul teknik önlemler alırız.</li>
+</ul>
+
+<h2>8. Hesap ve veri silme</h2>
+<p><strong>Oyunun içinden (hemen):</strong> Profil → Ayarlar → Hakkında → <strong>Hesabımı Sil</strong>. Uyarıyı onaylayıp aynı Google hesabıyla kimliğinizi yeniden doğruladığınızda Firebase Authentication hesabınız ve şu veriler sunucuda hemen silinir: bulut kaydı, sunucudaki oyun hesabı ve işlem kayıtları, oyuncu adı, sıralama kaydı, birlik üyeliği, başvuru ve bağış kayıtları; bu cihazdaki ilerleme ve ayarlar da temizlenir. Başka üyeleri olan bir birliğin lideriyseniz önce liderliği devretmeniz gerekir; birlikte yalnızca siz varsanız birlik dağıtılır. Diğer oyuncuların kayıtları etkilenmez (yalnızca birliğinizin üye sayısı ve toplam gücü güncellenir).</p>
+<p><strong>Oyuna erişemiyorsanız (e-posta ile):</strong></p>
+<ol>
+<li>Oyunda kullandığınız Google hesabının e-posta adresinden <strong>[DESTEK E-POSTASI]</strong> adresine "Kadim Yol – Hesap silme talebi" konulu bir e-posta gönderin; e-postaya oyuncu adınızı ekleyin.</li>
+<li>E-postanın hesabınızla eşleştiğini doğruladıktan sonra yukarıdaki verileri sileriz.</li>
+<li>İşlem tamamlandığında size e-postayla bilgi veririz (en geç [30] gün).</li>
+</ol>
+<p>Silme talebi web sayfası: <strong>[HESAP SİLME SAYFASI URL'Sİ]</strong>. Cihazınızdaki yerel verileri silmek için uygulamayı kaldırabilir veya Android ayarlarından uygulama verilerini temizleyebilirsiniz. Oyundan "Çıkış yap" ile hesabınızın oturumunu da kapatabilirsiniz.</p>
+
+<h2>9. Çocukların gizliliği</h2>
+<p>Oyun 13 yaşın altındaki çocuklara yönelik değildir ve bu yaştaki çocuklardan bilerek kişisel bilgi toplamayız. 13 yaşından küçük bir çocuğun bize bilgi verdiğini fark ederseniz lütfen bizimle iletişime geçin; ilgili hesabı ve verileri sileriz. [Hedef yaş grubu Play Console'da farklı belirlenirse bu bölüm güncellenmelidir.]</p>
+
+<h2>10. Haklarınız</h2>
+<p>Bulunduğunuz ülkenin mevzuatına (ör. KVKK, GDPR) bağlı olarak verilerinize erişme, düzeltme, silme, işlemeyi kısıtlama ve itiraz etme haklarına sahip olabilirsiniz. Bu talepler için aşağıdaki iletişim adresini kullanabilirsiniz.</p>
+
+<h2>11. Değişiklikler</h2>
+<p>Bu politikayı güncelleyebiliriz. Önemli değişiklikleri oyun içinde veya Google Play sayfasında duyururuz; güncel sürüm her zaman bu adreste yayımlanır.</p>
+
+<h2>12. İletişim</h2>
+<p>Geliştirici: AOM Games<br>E-posta: <strong>[DESTEK E-POSTASI]</strong><br>Adres: [İSTEĞE BAĞLI / PLAY CONSOLE'DAKİ ADRES]</p>
+</body>
+</html>
