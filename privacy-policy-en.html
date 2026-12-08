@@ -13,7 +13,7 @@ table{border-collapse:collapse;width:100%;font-size:14px}th,td{border:1px solid 
 </head>
 <body>
 <h1>The Ancient Road – Privacy Policy</h1>
-<p class="muted">Effective date: December 6, 2026 · Last updated: December 6, 2026<br>
+<p class="muted">Effective date: December 6, 2026 · Last updated: December 8, 2026<br>
 App: The Ancient Road (Turkish name: Kadim Yol) · Android package: com.bycaretta.kadimyol · Developer: AOM Games</p>
 
 <p>This policy explains what information is collected when you use The Ancient Road mobile game (the "Game"), how it is used, where it is stored and what your rights are. By using the Game you agree to this policy.</p>
@@ -22,7 +22,7 @@ App: The Ancient Road (Turkish name: Kadim Yol) · Android package: com.bycarett
 <ul>
 <li>You sign in to the Game with your Google account through Google's Firebase Authentication service.</li>
 <li>Your game progress, player name, ranking and guild information are stored in Google Cloud Firestore; game rules are enforced by Google Cloud Functions.</li>
-<li>The Game currently has <strong>no ads</strong>, <strong>no real-money purchases</strong>, and <strong>chat is disabled</strong>.</li>
+<li>The Game currently has <strong>no ads</strong>, <strong>no real-money purchases</strong>, and <strong>global and guild chat can be enabled</strong>.</li>
 <li>The Game does not access your location, contacts, camera, microphone, photos or files. The only permission it requests is internet access.</li>
 <li>We do not sell your data or share it with third parties for advertising.</li>
 </ul>
@@ -72,13 +72,13 @@ App: The Ancient Road (Turkish name: Kadim Yol) · Android package: com.bycarett
 <p><strong>Ads:</strong> this version of the Game shows no ads and contains no ad SDK. <strong>Purchases:</strong> real-money purchases are currently disabled; the in-game shop section is locked and no payment information is collected. If ads or in-app purchases are added in the future, this policy will be updated in the Game and on Google Play; payments will be processed only through Google Play Billing and your card details will never be shared with us.</p>
 
 <h2>6. Chat and moderation</h2>
-<p><strong>Current status:</strong> global and guild chat are shown as "Coming soon" and are disabled; no chat messages are collected.</p>
-<p><strong>If chat is enabled in the future:</strong> only players signed in with Google will be able to send messages; messages will be visible with the sender's player name to players in the same room; inappropriate content will be blocked by a word filter and sending limits; players will be able to report messages and block players; reported messages will be kept for at most 30 days for review and abuse prevention. The reporter's identity is not shown to the reported player. This section will be updated before chat is enabled.</p>
+<p>When global and guild chat are enabled, only players signed in with Google can access them. Message text, player name, user ID, guild name and sending time are processed and made available to players in the relevant room. Messages are filtered; sending limits, blocking and reporting are used for safety. Reporter identity is stored using a pseudonymous identifier (HMAC) and is not shown to other players. Authorized moderators can review reports and message evidence.</p>
+<p>Separate server message records are marked for automatic deletion after 30 days; deletion may be delayed. The latest 30 messages in each room may remain longer until replaced by newer messages or removed. This 30-day automatic deletion rule does not apply to report evidence, moderation or security records. Account deletion removes chat read and send state records and your own block list; sent messages, reports and audit records are not directly deleted. You may contact us to request deletion of these records. Do not share personal contact information in chat.</p>
 <p><strong>Player and guild names:</strong> names and guild descriptions visible to other players pass through an inappropriate-word filter. Players using inappropriate names may be asked to rename.</p>
 
 <h2>7. Retention and security</h2>
 <ul>
-<li>Your account and game data are kept while your account is active and are deleted within 30 days after a deletion request; records required by law or for abuse investigations may be kept only as long as necessary.</li>
+<li>Your account and game data are kept while your account is active and are deleted within 30 days after a deletion request; except chat records described in section 6; records required by law or for abuse investigations may be kept only as long as necessary.</li>
 <li>All communication between the app and the servers uses encrypted (HTTPS/TLS) connections.</li>
 <li>Database access is restricted by security rules: each player can read only their own save; economy and reward operations are validated only on the server.</li>
 <li>No system is 100% secure, but we take reasonable technical measures to protect your data.</li>
